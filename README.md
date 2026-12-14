@@ -1,4 +1,7 @@
-# clever-condor-90-mst-blitz
+# Minimum Spanning Tree Solver
+
+Exact, fast MST total-weight solver in pure Python (Kruskal + union-find,
+packed-integer edge sort). MIT licensed.
 
 [![make.fun · u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 [![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/grayson6865-dotcom/clever-condor-90-mst-blitz/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
@@ -18,6 +21,22 @@ python3 main.py <input.in> <output.out>
 With no arguments it reads the only `*.in` file in `/input` and writes to
 `/output`; with neither available it reads standard input and writes standard
 output (local testing only — grading uses the files).
+
+## Example
+
+Input:
+
+    3 3
+    0 1 1
+    1 2 2
+    0 2 10
+
+Output:
+
+    3
+
+(Edges of weight 1 and 2 form the minimum spanning tree; total = 3.
+A disconnected graph outputs -1; a single vertex outputs 0.)
 
 ## The entry
 
